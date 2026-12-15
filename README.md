@@ -21,8 +21,13 @@ Base: Embu das Artes / São Paulo, BR · Atendo em português
   Versão real em uso num restaurante; aqui vai a demo com dados de exemplo.
 
 ## Minhas ferramentas
-Python · FastAPI · SQLite · JavaScript · Excel / Google Sheets ·
-PowerShell · Git/GitHub
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## Vamos conversar?
 Estou começando a pegar freelas pequenos de automação.
